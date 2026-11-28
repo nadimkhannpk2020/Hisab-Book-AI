@@ -1,0 +1,59 @@
+{
+  "packageId": "com.hisabbook.ai",
+  "host": "REPLACE_WITH_YOUR_DEPLOYED_HTTPS_DOMAIN",
+  "name": "HISABBOOK AI",
+  "launcherName": "HisabBook",
+  "display": "standalone",
+  "themeColor": "#0F766E",
+  "themeColorDark": "#0B1120",
+  "navigationColor": "#FFFFFF",
+  "navigationColorDark": "#0F172A",
+  "navigationDividerColor": "#E2E8F0",
+  "navigationDividerColorDark": "#1E293B",
+  "backgroundColor": "#F6F8FA",
+  "enableNotifications": true,
+  "startUrl": "/",
+  "iconUrl": "/pwa-512x512.png",
+  "maskableIconUrl": "/pwa-maskable-512x512.png",
+  "monochromeIconUrl": "/pwa-192x192.png",
+  "splashScreenFadeOutDuration": 300,
+  "signingKey": {
+    "path": "./android.keystore",
+    "alias": "hisabbook-release"
+  },
+  "appVersionName": "1.0.0",
+  "appVersionCode": 1,
+  "shortcuts": [
+    {
+      "name": "Add Expense",
+      "shortName": "Expense",
+      "url": "/?action=add-expense",
+      "chosenIconUrl": "/pwa-192x192.png"
+    },
+    {
+      "name": "Scan Bill",
+      "shortName": "Scan",
+      "url": "/?action=scan-bill",
+      "chosenIconUrl": "/pwa-192x192.png"
+    },
+    {
+      "name": "Voice Entry",
+      "shortName": "Voice",
+      "url": "/?action=voice-entry",
+      "chosenIconUrl": "/pwa-192x192.png"
+    }
+  ],
+  "generatorApp": "bubblewrap-cli",
+  "webManifestUrl": "/manifest.webmanifest",
+  "fallbackType": "customtabs",
+  "features": {},
+  "alphaDependencies": {
+    "enabled": false
+  },
+  "enableSiteSettingsShortcut": true,
+  "isChromeOSOnly": false,
+  "isMetaQuest": false,
+  "fullScopeUrl": "/",
+  "minSdkVersion": 21,
+  "orientation": "portrait"
+}

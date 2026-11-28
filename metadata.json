@@ -1,0 +1,6 @@
+{
+  "name": "HISABBOOK – Personal Expense Manager",
+  "description": "Offline-first personal expense manager with Indian Rupee tracking, category analytics, multi-period reports, interactive charts, and PDF/Excel/CSV export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
